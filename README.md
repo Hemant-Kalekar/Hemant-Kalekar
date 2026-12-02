@@ -8,9 +8,7 @@
 
 ## `01 / About ME`
 
-<table>
-<tr>
-<td width="65%" valign="top">
+
 
 ### Hello, I'm Hemant Kalekar.
 
@@ -22,7 +20,6 @@ My work focuses on data cleaning, analysis, visualization, KPI reporting, and id
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/Hemant-Kalekar.png?size=220" width="180" style="border-radius:50%;" />
 
 <br/><br/>
 
