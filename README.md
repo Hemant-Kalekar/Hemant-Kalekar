@@ -1,20 +1,6 @@
-<div align="center">
+![Hemant Kalekar](profile.svg)
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=280&text=HEMANT%20KALEKAR&fontSize=58&fontColor=FFFFFF&stroke=1F6FEB&strokeWidth=1&animation=twinkling&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE&descSize=17&descAlignY=70&color=0:050816,45:101B3D,100:25104A" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2500&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Turning+Raw+Data+Into+Insights;Building+Interactive+Dashboards;SQL+%7C+Power+BI+%7C+Tableau+%7C+Excel;Learning.+Analyzing.+Improving." />
-
-<br/>
-
-<img src="https://img.shields.io/badge/ROLE-DATA%20ANALYST-0A192F?style=for-the-badge&labelColor=161B22" />
-<img src="https://img.shields.io/badge/FOCUS-BUSINESS%20INTELLIGENCE-0A192F?style=for-the-badge&labelColor=161B22" />
-<img src="https://img.shields.io/badge/LOCATION-INDIA-0A192F?style=for-the-badge&labelColor=161B22" />
-
-<br/><br/>
-
-<a href="https://github.com/Hemant-Kalekar">
-<img src="https://komarev.com/ghpvc/?username=Hemant-Kalekar&style=for-the-badge&color=1F6FEB&label=PROFILE+VIEWS" />
-</a>
 
 </div>
 
