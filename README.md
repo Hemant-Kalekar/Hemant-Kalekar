@@ -20,7 +20,7 @@
 
 ---
 
-## `01 / SYSTEM PROFILE`
+## `01 / About ME`
 
 <table>
 <tr>
@@ -32,10 +32,6 @@ I am an aspiring **Data Analyst** passionate about transforming raw data into me
 
 My work focuses on data cleaning, analysis, visualization, KPI reporting, and identifying patterns that help solve business problems.
 
-- Currently strengthening my SQL and Python skills.
-- Building analytical dashboards using Power BI and Tableau.
-- Interested in Business Intelligence and Data Engineering.
-- Always learning and improving through practical projects.
 
 </td>
 <td width="35%" align="center" valign="middle">
