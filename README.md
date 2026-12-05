@@ -1,3 +1,15 @@
+
+
+
+
+
+
+
+
+
+
+
+
 ![Hemant Kalekar](profile.svg)
 
 
@@ -132,15 +144,7 @@ Analyzed loan data to understand loan status, borrower distribution, loan grades
 ---
 
 
-## 📊 GitHub Analytics
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Hemant-Kalekar&show_icons=true&theme=radical&hide_border=true&rank_icon=github" alt="Hemant's GitHub Stats" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hemant-Kalekar&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" />
-
-</div>
 
 ### 📈 Streak Stats
 
@@ -153,7 +157,7 @@ Analyzed loan data to understand loan status, borrower distribution, loan grades
 
 ---
 
-## `06 / EDUCATION`
+## `05 / EDUCATION`
 
 **Bachelor of Commerce (B.Com)**
 
@@ -161,7 +165,7 @@ University of Mumbai · 2025
 
 ---
 
-## `07 / LET'S CONNECT`
+## `06 / LET'S CONNECT`
 
 <div align="center">
 
